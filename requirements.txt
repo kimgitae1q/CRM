@@ -16,3 +16,4 @@ pre-commit>=4.3,<5.0
 pytest>=8.4,<9.0
 pytest-asyncio>=1.2,<2.0
 ruff>=0.13,<0.14
+prometheus-client==0.26.0
