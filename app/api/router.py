@@ -2,6 +2,7 @@ from fastapi import APIRouter
 
 from app.api.routes import (
     auth,
+    bank_accounts,
     catalogs,
     comments,
     companies,
@@ -26,3 +27,4 @@ api_router.include_router(comments.router)
 api_router.include_router(reminders.router)
 api_router.include_router(catalogs.router)
 api_router.include_router(legal_entities.router)
+api_router.include_router(bank_accounts.router)
