@@ -12,6 +12,7 @@ from app.core.security import decode_access_token
 from app.db.session import get_db_session
 from app.models.user import User
 from app.services.auth import AuthService
+from app.services.bank_accounts import BankAccountService
 from app.services.catalogs import CatalogService
 from app.services.comments import CommentService
 from app.services.companies import CompanyService
@@ -58,6 +59,12 @@ def get_legal_entity_service(
     session: AsyncSession = Depends(get_db_session),
 ) -> LegalEntityService:
     return LegalEntityService(session)
+
+
+def get_bank_account_service(
+    session: AsyncSession = Depends(get_db_session),
+) -> BankAccountService:
+    return BankAccountService(session)
 
 
 def get_project_service(
